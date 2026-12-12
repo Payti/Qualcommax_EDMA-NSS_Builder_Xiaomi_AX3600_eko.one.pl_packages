@@ -566,7 +566,7 @@ jobs:
 
           gh release create "$tag_name" \
             --repo "$GITHUB_REPOSITORY" \
-            --title "OpenWrt edma-${{ matrix.nss_version }}$date" \
+            --title "OpenWrt edma-${{ matrix.nss_version }} $date" \
             --notes-file release_notes.md \
             "${renamed_assets[@]}"
 
